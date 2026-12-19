@@ -1,0 +1,10 @@
+{
+  "name": "northswarm",
+  "version": "0.1.0",
+  "description": "Queen-led agent swarm MCP server for Claude Code",
+  "author": {"name": "Abu Samet Ibna Haque"},
+  "mcpServers": {
+    "northswarm": {"command": "python3", "args": ["-m", "northswarm", "mcp"],
+                   "env": {"PYTHONPATH": "src"}}
+  }
+}
