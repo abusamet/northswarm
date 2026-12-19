@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "northswarm"
+version = "0.1.0"
+description = "Queen-led agent swarm: 64 workers, shared memory, model routing, token budget"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Abu Samet Ibna Haque"}]
+requires-python = ">=3.11"
+[project.scripts]
+northswarm = "northswarm.cli:main"
+[tool.setuptools.packages.find]
+where = ["src"]
